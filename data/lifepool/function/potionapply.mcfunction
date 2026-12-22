@@ -1,7 +1,5 @@
 execute store result score potionrng random_number run random value 1..20
 
-say test
-
 # Nausia
 $execute if score potionrng random_number matches 1 run effect give @p minecraft:nausea $(potionrng)
 
